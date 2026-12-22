@@ -56,8 +56,8 @@ export default function ContactPage() {
           </a>
         </div>
         <p style={{ marginTop: 45, maxWidth: 600 }}>
-          Based in Michigan. Completing my software engineering degree, with
-          graduation expected in December 2026.
+          Based in Michigan. Graduated from Ferris State University with a
+          B.S. in Software Engineering in December 2026.
         </p>
       </section>
     </>

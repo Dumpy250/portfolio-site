@@ -17,7 +17,7 @@ export default function AboutPage() {
           and a bit more.
         </h1>
         <p>
-          I’m Cameron, a software engineering student in Michigan. My work
+          I’m Cameron, a software engineering graduate in Michigan. My work
           includes applications, simulation tools, and games.
         </p>
       </header>
@@ -40,8 +40,8 @@ export default function AboutPage() {
         <div className="about-body">
           <h2>What I’ve been working on.</h2>
           <p>
-            I’m completing my bachelor’s degree in Digital Media Software
-            Engineering at Ferris State University. Expected graduation: December 2026.
+            I earned my B.S. in Software Engineering at Ferris State University
+            in December 2026.
           </p>
           <p>
             My work spans Java/Spring Boot and React applications, C# / ASP.NET
@@ -63,10 +63,10 @@ export default function AboutPage() {
               </p>
             </div>
             <div>
-              <p className="eyebrow">Education / Expected graduation: December 2026</p>
+              <p className="eyebrow">Education / Graduated December 2026</p>
               <h3>Ferris State University</h3>
               <p>
-                Digital Media Software Engineering. My capstone, CARLA
+                B.S. in Software Engineering. My capstone, CARLA
                 Observability Toolkit, connects telemetry capture to saved-run
                 validation, a Flask API, and a React dashboard.
               </p>

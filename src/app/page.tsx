@@ -43,7 +43,7 @@ export default function Home() {
             <em>systems.</em>
           </h1>
           <p className="hero-intro">
-            I’m Cameron Basham, a software engineering student in Michigan
+            I’m Cameron Basham, a software engineering graduate in Michigan
             building full-stack applications, simulation tools, and
             computer-vision prototypes.
           </p>
@@ -109,7 +109,7 @@ export default function Home() {
           <span aria-hidden="true">✳</span>
           <span>Ferris State University</span>
           <span aria-hidden="true">✳</span>
-          <span>Expected graduation / Dec 2026</span>
+          <span>Graduated / Dec 2026</span>
         </div>
       </div>
       <section

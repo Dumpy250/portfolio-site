@@ -15,7 +15,7 @@ const mono = Geist_Mono({
   display: "swap",
 });
 const description =
-  "Cameron Basham — software engineering student working on applications, simulation tools, computer vision, and games. Expected graduation December 2026.";
+  "Cameron Basham — software engineering graduate working on applications, simulation tools, computer vision, and games. B.S. in Software Engineering, December 2026.";
 export const metadata: Metadata = {
   title: {
     default: "Cameron Basham — Software Engineer",
